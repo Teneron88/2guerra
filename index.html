@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2ª Guerra Mundial - Um Olhar Histórico</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabecalho Principal -->
+  <header>
+    <h1>2ª Guerra Mundial</h1>
+    <p class="subtitulo">O conflito que redefiniu o mundo moderno (1939 - 1945)</p>
+    
+    <!-- Atalhos no Cabecalho -->
+    <nav class="header-nav">
+      <a href="#videos-secao" class="btn-atalho">Conferir vídeos sobre</a>
+      <a href="https://www.youtube.com/watch?v=NnFQpPSo99A&list=PLnw3wEA8sbEHMRDU7mZJRZGD6cMqQPbgg" target="_blank" class="btn-atalho btn-playlist">
+        Playlist Nerdologia (YouTube) ↗
+      </a>
+    </nav>
+  </header>
+
+  <main class="container">
+    
+    <!-- Visao Geral -->
+    <section class="card">
+      <h2>O que foi o conflito?</h2>
+      <p>
+        A <strong>Segunda Guerra Mundial</strong> foi o maior conflito armado da história da humanidade. Ela envolveu mais de 30 países e dividiu o mundo em dois grandes blocos: os <strong>Aliados</strong> (liderados por Reino Unido, URSS, EUA e França) e o <strong>Eixo</strong> (Alemanha, Itália e Japão).
+      </p>
+      <p>
+        Tudo começou em 1º de setembro de 1939, quando a Alemanha invadiu a Polônia. O conflito se espalhou pela Europa, Ásia e África, terminando apenas em 1945 com a derrota total das potências do Eixo.
+      </p>
+    </section>
+
+    <!-- Curiosidades com Card Flip Dinâmico -->
+    <section class="card">
+      <h2>Fatos & Curiosidades Históricas</h2>
+      <p>Clique nas cartas para revelá-las! A cada 3 cartas viradas, novas curiosidades serão liberadas (até o máximo de 12).</p>
+
+      <div class="curiosidades-grid" id="curiosidades-container">
+        <!-- As cartas sao inseridas e geradas dinamicamente via JS -->
+      </div>
+      <p id="contador-flips" class="contador-texto">Cartas viradas: 0 de 12</p>
+    </section>
+
+   <!-- Material Audiovisual -->
+<section class="card" id="videos-secao">
+  <h2>Conteúdo Audiovisual & Análises</h2>
+  <p>Assista aos vídeos selecionados para aprofundar seus conhecimentos sobre o conflito:</p>
+
+  <div class="videos-grid">
+    
+    <!-- Video 1: Heróis do dia D -->
+    <div class="video-item">
+      <h3>Heróis do dia D - Discovery</h3>
+          
+      <a href="https://www.youtube.com/watch?v=HCQ3Gu5j2Sc" target="_blank" rel="noopener noreferrer" class="thumb-link">
+        <img src="https://i3.ytimg.com/vi/HCQ3Gu5j2Sc/hqdefault.jpg" alt="Thumbnail A Segunda Guerra Mundial">
+        <span class="thumb-tag">Assistir diretamente no YouTube ↗</span>
+      </a>
+    </div>
+
+    <!-- Video 2: Nerdologia -->
+    <div class="video-item">
+      <h3> Curiosidades e Apoio Sobre o Assunto</h3>
+
+      <a href="https://www.youtube.com/watch?v=S43v55w5aYI" target="_blank" rel="noopener noreferrer" class="thumb-link">
+        <img src="Imagem/saiba.jpg" alt="Thumbnail O Brasil na Segunda Guerra">
+        <span class="thumb-tag btn-playlist-tag">Assistir diretamente no YouTube ↗</span>
+      </a>
+    </div>
+
+  </div>
+</section>
+    <!-- Quiz Rápido -->
+    <section class="card quiz-section">
+      <h2>Teste seu conhecimento!</h2>
+      <p id="pergunta-quiz">Em que ano terminou a Segunda Guerra Mundial?</p>
+      
+      <div class="opcoes-quiz">
+        <button onclick="verificarResposta(1943)">1943</button>
+        <button onclick="verificarResposta(1945)">1945</button>
+        <button onclick="verificarResposta(1950)">1950</button>
+      </div>
+
+      <p id="resultado-quiz" class="resultado"></p>
+    </section>
+
+    <!-- Indicacao de Filmes -->
+    <section class="card">
+      <h2>Indicação de Filmes para Estudar o Tema</h2>
+      <p>O cinema é uma excelente ferramenta para compreender a dimensão humana e social desse conflito. Confira estas 3 obras aclamadas:</p>
+
+      <div class="filmes-grid">
+        
+        <!-- Filme 1 -->
+        <div class="filme-card">
+          <img src="Imagem/menino.jpg" alt="Cartaz do filme O Menino do Pijama Listrado">
+          <h3>O Menino do Pijama Listrado</h3>
+          <p>Mostra a amizade inocente entre o filho de um oficial nazista e um menino judeu preso em um campo de concentração.</p>
+        </div>
+
+        <!-- Filme 2 -->
+        <div class="filme-card">
+          <img src="Imagem/vida.jpg" alt="Cartaz do filme A Vida é Bela">
+          <h3>A Vida é Bela</h3>
+          <p>Um pai judeu usa o humor e a imaginação para proteger seu pequeno filho dos horrores de um campo de concentração.</p>
+        </div>
+
+        <!-- Filme 3 -->
+        <div class="filme-card">
+          <img src="Imagem/pianista.jpg" alt="Cartaz do filme O Pianista">
+          <h3>O Pianista</h3>
+          <p>A história real do pianista judeu Władysław Szpilman tentando sobreviver na Varsóvia devastada pela invasão nazista.</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Conteúdo pedagógico voltado para o Ensino Médio | Desenvolvido para VS Code</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
